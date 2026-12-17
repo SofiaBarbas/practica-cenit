@@ -1,2 +1,1 @@
-*Práçtica para probar la Placa CENIT v1*
-
+# Práctica para probar la Placa CENIT v1
